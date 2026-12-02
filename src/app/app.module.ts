@@ -25,7 +25,6 @@ import { TitleComponent } from './shared/title/title.component';
     UsersComponent,
     ViewTransitionComponent,
     HeavyLoadersSlowComponent,
-    SidemenuComponent,
     TitleComponent,
   ],
   imports: [BrowserModule, AppRoutingModule],
